@@ -27,4 +27,10 @@ class ReportPrinterTest {
     void unknownFormat() {
         assertThrows(IllegalArgumentException.class, () -> new ReportPrinter().print(stations, "pdf"));
     }
+
+    @Test
+    void markdownFormat() {
+        assertEquals("# Станции\n1. Минск - 8 путей\n",
+                new ReportPrinter().print(stations, "markdown"));
+    }
 }
