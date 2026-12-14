@@ -10,11 +10,11 @@ public class StationDescriber {
 
     public StationDescriber() {
         descriptions.put(StationType.PASSENGER,
-                station -> return station.getName() + ": пассажирская станция, посадка и высадка");
+                station -> station.getName() + ": пассажирская станция, посадка и высадка");
         descriptions.put(StationType.FREIGHT,
-                station -> return station.getName() + ": грузовая станция, погрузка и выгрузка");
+                station -> station.getName() + ": грузовая станция, погрузка и выгрузка");
         descriptions.put(StationType.SORTING,
-                station -> return station.getName() + ": сортировочная станция, формирование составов");
+                station -> station.getName() + ": сортировочная станция, формирование составов");
     }
 
     public String describe(Station station) {
